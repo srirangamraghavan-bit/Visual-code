@@ -1,0 +1,6 @@
+{
+  "name": "SortSim: Complexity Lab",
+  "description": "Interactive performance comparison of Bubble Sort and Merge Sort algorithms with real-time visualization and complexity analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
